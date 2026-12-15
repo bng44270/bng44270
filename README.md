@@ -56,7 +56,7 @@ If you would be interested in custom development, systems architecture, or busin
 Join the group discussion on    
 [<img src="https://raw.githubusercontent.com/bng44270/bng44270/main/images/discord-logo-blue.png">][discord url]
 -->
-[root 2 url]:  https://bng44270.github.io/root2html
+[root 2 url]:  https://bng44270.github.io/root2.html
 [lua script url]:  https://github.com/bng44270/lua-scripts
 [lxcli repo url]:  https://github.com/bng44270/lxcli
 [datagrid demo url]:  https://bng44270.github.io/csv.html
