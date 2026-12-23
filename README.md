@@ -46,7 +46,10 @@ There are a few web apps that I have developed that are available for you to pla
 * [Leaflet Demo][leaflet demo url] Maintain a collection of geographic coordinates wtih metadata using web browser local storage (also uses [Leaflet][leaflet url])
 * [DC Boundary Stone Demo][leaflet dc demo url] This is a custom [Leaflet][leaflet url] demo to display information for Washington, DC boundary stones.  The [DC Stones][dc stones public url] public website contains an embedded GeoJSON map which is acccessible via the [gist][dc stones geojson url].
 * [Blockly Demo][blockly demo url]  Visually devevlop with drag-drop logic blocks, convert to JavaScript, and download code using [Blockly][blockly url].  
+  
+Since I also have an interest in mathematics, here are a few things I've done as an amateur:  
 * [Root 2 Fun][root 2 url]  A few cool graphics illustrating the geometric properies of the square root of 2.  
+* [3x3 Sequential Grid][3x3 grid url]  Interesting properties of a sequential grid of numbers (like the one on a calculator or a remote control)  
   
 I use my [LinkedIn profile][linkedin profile] to maintain detailed information my career experience including education and certifications.  
   
@@ -56,6 +59,7 @@ If you would be interested in custom development, systems architecture, or busin
 Join the group discussion on    
 [<img src="https://raw.githubusercontent.com/bng44270/bng44270/main/images/discord-logo-blue.png">][discord url]
 -->
+[3x3 grid url]:  https://bng44270.github.io/3x3.html
 [root 2 url]:  https://bng44270.github.io/root2.html
 [lua script url]:  https://github.com/bng44270/lua-scripts
 [lxcli repo url]:  https://github.com/bng44270/lxcli
